@@ -1,2 +1,5 @@
 # Pinned guidance
 Canonical source Kirjane/Operation-FORGE.kirion at 86238cd6eb86aafa9477535014fab3e46a5573c7. Read arsenal/manifest.json and resolve selected entries at their own pinned source commits/paths/blob hashes. Relevant candidates: kirion-core, kirion-dispatch, kirion-architecture, kirion-worker, kirion-runtime, kirion-qa; include dependency closure and applicable frontend references if required by the registry. Read arsenal/adapters/antigravity/GEMINI.fragment.md. Registry is draft, not automatic adoption. Manual guidance only; native activation/consumption not attested. Preparation retrieved core, architecture, worker, QA and adapters at registry pin; per-entry verification incomplete. Do not install globally or promote skills. Record actual retrieval and unavailable capabilities.
+
+
+Worker manually consumed pinned ChatGPT supervised adapter and core, dispatch, session-host, architecture, worker, runtime, QA, evidence, security and frontend guidance from the registry's exact per-entry commits with matching blob SHAs. Native trusted-host activation not claimed. This native Android app is not the frontend_web harness.
