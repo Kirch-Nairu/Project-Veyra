@@ -1,0 +1,2 @@
+# Local storage
+Use filesDir/saved_remotes.json and filesDir/scan_history.json for persistent local records; cacheDir/product_lookup for disposable lookup cache. SharedPreferences for theme/settings. Bound history to 50 entries and cache to 24h freshness (proposed defaults); allow clear history and remove remotes. Serialize writes, use atomic replacement, recover gracefully from malformed JSON without silently overwriting recoverable data. No images or credentials stored. No SQL, Room or cloud sync. Exclude sensitive/local records from backups where applicable.
